@@ -1,6 +1,5 @@
 Instalacja virtualenva i virtualenvwrapper'a
-`sudo pip install virtualenv`
-`sudo pip install virtualenvwrapper`
+`sudo pip install virtualenv && sudo pip install virtualenvwrapper && sudo pip install --upgrade pip`
 
 ***
 
