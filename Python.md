@@ -50,5 +50,6 @@ mkdir -p $WORKON_HOME
 export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
 export WORKON_HOME=~/.virtualenvs
 source /home/proozack/.local/bin/virtualenvwrapper.sh
+export PYTHONPATH=$PYTHONPATH:/usr/bin/python3.7
 ```
 
