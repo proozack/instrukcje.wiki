@@ -38,3 +38,16 @@ workon my_project
 
 ***
 
+
+
+Python3.7
+apt-get install python3.7
+apt-get install python3-pip
+pip3 install virtualenvwrapper
+export WORKON_HOME=~/Envs
+mkdir -p $WORKON_HOME
+export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
+export WORKON_HOME=~/.virtualenvs
+source /home/proozack/.local/bin/virtualenvwrapper.sh
+
+
