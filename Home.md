@@ -4,3 +4,4 @@
 * [ Python]( Python)
 * [ Docker]( Docker)
 * [ Postgres]( Postgres)
+* [ Redis]( Redis)
