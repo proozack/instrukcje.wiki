@@ -19,3 +19,4 @@ ln -s ~/rcfiles/tmux.conf ~/.tmux.conf && \
 git clone https://github.com/gmarik/vundle.git ~/.vim/bundle/vundle && \
 vim +BundleInstall +qall
 ```
+lub konfig vima https://github.com/gpakosz/.tmux
