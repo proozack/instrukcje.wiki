@@ -52,3 +52,8 @@ export WORKON_HOME=~/.virtualenvs
 source /home/proozack/.local/bin/virtualenvwrapper.sh
 ```
 
+
+
+
+python migrate.py db init
+python migrate.py db migrate
