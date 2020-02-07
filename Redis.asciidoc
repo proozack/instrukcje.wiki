@@ -1,2 +1,5 @@
 instalacja redisa
 sudo apt-get install redis-server
+
+
+redis-cli -h 127.0.0.1 -p 11002 -n 0
