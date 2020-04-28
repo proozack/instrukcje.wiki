@@ -24,3 +24,4 @@ lub konfig vima https://github.com/gpakosz/.tmux
 
 Tmux:
 Ctr + a + % = split window
+Ctr + a + Arrow Right = change windows
