@@ -21,3 +21,8 @@ vim +BundleInstall +qall
 ```
 
 lub konfig vima https://github.com/gpakosz/.tmux
+
+
+
+usunięcie trailing
+:%s/\s\+$//e
