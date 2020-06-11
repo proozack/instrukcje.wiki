@@ -5,3 +5,4 @@
 * [ Docker]( Docker)
 * [ Postgres]( Postgres)
 * [ Redis]( Redis)
+* [ Ipython]( Ipython)
