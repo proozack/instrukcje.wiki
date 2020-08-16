@@ -1,46 +1,50 @@
-# Flask app.context
+h1. Ipython 
+
+h2. Flask app.context
+
 import app from youre_app eg. 
 
-`from wm import app`
-
 <pre>
-<code>
-with app.app_context():
-    o = Ofert.query.all()
+<code class="python">
+from app.modules.ims.models import Ofert
+from wm import app
+In [6]: with app.app_context():
+o = Ofert.query.all()
     for i in o:
-        print(i)
+        print('{} {}'.format(i.title, i.price))
+
 </code>
 </pre>
 
 
-# Build personalized ipython 
+h2.  Build personalized ipython 
 
 **Step 1:** Make sure you have the latest ipython version installed
 
-`$ ipython --version`
+<pre>$ ipython --version</pre>
 
 **Step 2:** find out where your config file is
 
-`$ ipython profile create`
+<pre>$ ipython profile create</pre>
 
 **Step 3:** Open the config file with an editor based on the location of your config file. I use atom. For example:
 
-`$ atom ~/.ipython/profile_default/ipython_config.py`
+<pre>$ atom ~/.ipython/profile_default/ipython_config.py</pre>
 
 **Step 4:** Look for the following lines in the config file:
 
-`c.InteractiveShellApp.extensions = []`
+<pre>c.InteractiveShellApp.extensions = []</pre>
 change it to:
 
-`c.InteractiveShellApp.extensions = ['autoreload']`
+<pre>c.InteractiveShellApp.extensions = ['autoreload']</pre>
 and then uncomment that line
 
 find:
 
-`c.InteractiveShellApp.exec_lines = []`
+<pre>c.InteractiveShellApp.exec_lines = []</pre>
 change it to:
 
-`c.InteractiveShellApp.exec_lines = ['%autoreload 2']`
+<pre>c.InteractiveShellApp.exec_lines = ['%autoreload 2']</pre>
 and then uncomment that line
 
 Done.
