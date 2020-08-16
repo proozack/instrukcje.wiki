@@ -1,3 +1,18 @@
+# Flask app.context
+import app from youre_app eg. 
+
+`from wm import app`
+
+`
+with app.app_context():
+    o = Ofert.query.all()
+    for i in o:
+        print(i)
+`
+
+
+# Build personalized ipython 
+
 **Step 1:** Make sure you have the latest ipython version installed
 
 `$ ipython --version`
