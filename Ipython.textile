@@ -3,12 +3,14 @@ import app from youre_app eg.
 
 `from wm import app`
 
-`
+<pre>
+<code>
 with app.app_context():
     o = Ofert.query.all()
     for i in o:
         print(i)
-`
+</code>
+</pre>
 
 
 # Build personalized ipython 
