@@ -1,0 +1,26 @@
+
+Logowanie się do kontenera:
+
+`docker exec -it postgres bash`
+
+`docker images` - Lista obrazów
+
+`./build.sh` - Budowanie obrazu
+
+`docker rmi 5de115f94916` - usuwa obraz
+
+
+<pre>
+docker run -d \
+--name postgres \
+-e POSTGRES_PASSWORD=<!PASSWORD!> \
+-e PGDATA=/var/lib/postgresql/data/pgdata \
+-v /resources/pg_data:/var/lib/postgresql/data \
+-p "7011:5432" \
+postgres:12.4
+</pre>
+
+
+<pre>
+docker run --name nginx -v /home/prunio/2py/static:/usr/share/nginx/html:ro -d -p "7003:80" nginx:1.18 
+</pre>
