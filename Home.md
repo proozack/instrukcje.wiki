@@ -12,3 +12,7 @@
 * [ Postgres]( Postgres)
 * [ Redis]( Redis)
 * [ Ipython]( Ipython)
+
+
+**LINUX**
+* [find](find)
