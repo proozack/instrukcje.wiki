@@ -1,0 +1,16 @@
+
+Wykonanie aktualizacji:
+
+<pre>
+flask db upgrade
+</pre>
+
+
+jak się pojawia 
+<pre>
+ERROR [root] Error: Target database is not up to date.
+</pre>
+To trzeba zrobić:
+<pre>flask db stamp head
+flask db migrate
+flask db upgrade</pre>
