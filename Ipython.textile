@@ -16,6 +16,8 @@ with app.app_context():
 </code>
 </pre>
 
+h3. Alternative:
+
 <pre>
 <code class="python">
 import app
