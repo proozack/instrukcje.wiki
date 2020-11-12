@@ -17,8 +17,9 @@ with app.app_context():
 </pre>
 
 <pre>
-<code>
+<code class="python">
 import app
+from app.modules.price.tools import BrandTools
 w = app.create_app()
 with w.app_context():
     bt = BrandTools()
