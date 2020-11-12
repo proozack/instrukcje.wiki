@@ -8,11 +8,22 @@ import app from youre_app eg.
 <code class="python">
 from app.modules.ims.models import Ofert
 from wm import app
-In [6]: with app.app_context():
-o = Ofert.query.all()
+with app.app_context():
+    o = Ofert.query.all()
     for i in o:
         print('{} {}'.format(i.title, i.price))
 
+</code>
+</pre>
+
+<pre>
+<code>
+import app
+w = app.create_app()
+with w.app_context():
+    bt = BrandTools()
+    g = bt.search_brand('eldar paola')
+    print(g)
 </code>
 </pre>
 
