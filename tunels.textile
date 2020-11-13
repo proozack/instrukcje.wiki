@@ -3,3 +3,8 @@ ssh -L dev_machine:5433:destnanion_host:5432 localhost
 </pre>
 
 pierwszy adres to twój dev na przykład, jak mozesz się z niego połaczyć z serwerer drugi to masyzna docelowa i port na którym jest usługa
+
+
+<pre>
+sudo lsof -i -P -n | grep LISTEN
+</pre>
