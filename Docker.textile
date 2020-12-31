@@ -1,14 +1,37 @@
 
 Logowanie się do kontenera:
 
-`docker exec -it postgres bash`
+* Logowanie do kontenera: <pre>docker exec -it postgres bash</pre>
+* Lista obrazów: <pre>docker images</pre>
+* Budowanie obrazu: <pre>./build.sh</pre>
+* Usuwa obraz: <pre>docker rmi 5de115f94916</pre>
 
-`docker images` - Lista obrazów
 
-`./build.sh` - Budowanie obrazu
+h1. Nginx:
 
-`docker rmi 5de115f94916` - usuwa obraz
+<pre>
+docker run \
+--name nginx \
+-v /home/prunio/2py/static:/usr/share/nginx/html:ro \
+-d -p "7003:80" \
+nginx:1.18 
+</pre>
 
+h1. PostgreSQL:
+
+* Default port
+
+<pre>
+docker run -d \
+--name postgres \
+-e POSTGRES_PASSWORD=<!PASSWORD!> \
+-e PGDATA=/var/lib/postgresql/data/pgdata \
+-v /resources/pg_data:/var/lib/postgresql/data \
+-p "5432:5432" \
+postgres:12.4
+</pre>
+
+* Change port
 
 <pre>
 docker run -d \
@@ -20,7 +43,13 @@ docker run -d \
 postgres:12.4
 </pre>
 
+h1. MariaDB:
 
 <pre>
-docker run --name nginx -v /home/prunio/2py/static:/usr/share/nginx/html:ro -d -p "7003:80" nginx:1.18 
+docker run -d \
+--name mariadb \
+-e MYSQL_ROOT_PASSWORD=<!PASSWORD!> \
+-v /resources/maria_data:/var/lib/mysql \
+-p "3306:3306" \
+-d mariadb:latest
 </pre>
