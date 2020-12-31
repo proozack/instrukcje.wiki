@@ -62,3 +62,14 @@ Restoring data from dump files
 For restoring data. You can use docker exec command with -i flag, similar to the following:
 
 $ docker exec -i some-mariadb sh -c 'exec mysql -uroot -p"$MYSQL_ROOT_PASSWORD"' < /some/path/on/your/host/all-databases.sql
+
+
+h1. Apache & PHP
+
+<pre>
+docker pull php:7.4-apache
+docker volume create apache-data
+docker volume inspect apache-data
+ln -s /var/lib/docker/volumes/apache-data/_data /apache
+docker run -d --name apache-php -p 80:80 -v apache-data:/var/www/html  php:7.4-apache
+</pre>
