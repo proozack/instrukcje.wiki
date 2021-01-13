@@ -54,6 +54,18 @@ docker run -d \
 -d mariadb:latest
 </pre>
 
+Restartowanie hasła root
+
+<pre>
+docker run -d \
+--name mariadb \
+-e MYSQL_ROOT_PASSWORD=<!Passowrd!> \
+-v /resources/maria_data:/var/lib/mysql \
+-p "3306:3306" \
+-d mariadb:latest \
+--skip-grant-tables
+</pre>
+
 Creating database dumps
 Most of the normal tools will work, although their usage might be a little convoluted in some cases to ensure they have access to the mysqld server. A simple way to ensure this is to use docker exec and run the tool from the same container, similar to the following:
 
