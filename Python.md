@@ -61,3 +61,7 @@ source /usr/local/bin/virtualenvwrapper.sh
 
 python migrate.py db init
 python migrate.py db migrate
+
+
+run celery
+celery -A tasks worker --loglevel=INFO
