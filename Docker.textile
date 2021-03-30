@@ -93,3 +93,5 @@ docker volume inspect apache-data
 ln -s /var/lib/docker/volumes/apache-data/_data /apache
 docker run -d --name apache-php -p 80:80 -v apache-data:/var/www/html  php:7.4-apache
 </pre>
+
+docker update --restart unless-stopped $(docker ps -q)
