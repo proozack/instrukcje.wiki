@@ -14,7 +14,8 @@ docker run \
 --name nginx \
 -v /home/prunio/2py/static:/usr/share/nginx/html:ro \
 -d -p "7003:80" \
-nginx:1.18 
+nginx:1.18 \
+--restart unless-stopped
 </pre>
 
 h1. PostgreSQL:
@@ -28,7 +29,8 @@ docker run -d \
 -e PGDATA=/var/lib/postgresql/data/pgdata \
 -v /resources/pg_data:/var/lib/postgresql/data \
 -p "5432:5432" \
-postgres:12.4
+postgres:12.4 \
+--restart unless-stopped
 </pre>
 
 * Change port
@@ -40,7 +42,8 @@ docker run -d \
 -e PGDATA=/var/lib/postgresql/data/pgdata \
 -v /resources/pg_data:/var/lib/postgresql/data \
 -p "7011:5432" \
-postgres:12.4
+postgres:12.4 \
+--restart unless-stopped
 </pre>
 
 h1. MariaDB:
@@ -51,7 +54,8 @@ docker run -d \
 -e MYSQL_ROOT_PASSWORD=<!PASSWORD!> \
 -v /resources/maria_data:/var/lib/mysql \
 -p "3306:3306" \
--d mariadb:latest
+-d mariadb:latest \
+--restart unless-stopped
 </pre>
 
 Restartowanie hasła root
@@ -63,7 +67,8 @@ docker run -d \
 -v /resources/maria_data:/var/lib/mysql \
 -p "3306:3306" \
 -d mariadb:latest \
---skip-grant-tables
+--skip-grant-tables \
+--restart unless-stopped
 </pre>
 
 Creating database dumps
