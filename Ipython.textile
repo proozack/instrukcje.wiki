@@ -1,5 +1,12 @@
 h1. Ipython 
 
+h2. Autoreload
+
+<pre>
+%load_ext autoreload
+In [2]: %autoreload 2
+</pre>
+
 h2. Flask app.context
 
 import app from youre_app eg. 
