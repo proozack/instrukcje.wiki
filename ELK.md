@@ -8,7 +8,10 @@ chgrp -R 1000 /resources/kibana
 
 docker run --name kib01-test --net elastic -p 7021:5601 -e "ELASTICSEARCH_HOSTS=http://es01-test:9200" -v /resources/kibana/data:/usr/share/kibana/data docker.elastic.co/kibana/kibana:7.16.2
 
-chgrp 1000 /resources/logstash/
-chmod -R g+rwx /resources/logstash/
 
-5044:5044
+chmod -R g+rwx /resources/logstash/
+chgrp -R 1000 /resources/logstash/
+
+docker run --rm -it -v /resources/logstash/settings/:/usr/share/logstash/config/ -v /resources/logstash/pipeline/:/usr/share/logstash/pipeline/ docker.elastic.co/logstash/logstash:7.16.2
+
+-- 5044:5044
