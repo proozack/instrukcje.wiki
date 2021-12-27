@@ -12,6 +12,6 @@ docker run --name kib01-test --net elastic -p 7021:5601 -e "ELASTICSEARCH_HOSTS=
 chmod -R g+rwx /resources/logstash/
 chgrp -R 1000 /resources/logstash/
 
-docker run --rm -it -v /resources/logstash/settings/:/usr/share/logstash/config/ -v /resources/logstash/pipeline/:/usr/share/logstash/pipeline/ docker.elastic.co/logstash/logstash:7.16.2
-
+docker run --rm -it --name=logstash -p 12101:12101 --user=root -v /resources/logstash/pipeline/:/usr/share/logstash/pipeline/ -v /resources/logstash/settings/logstash.yml:/usr/share/logstash/config/logstash.yml -v logstash-queue:/usr/share/logstash/data/queue docker.elastic.co/logstash/logstash:7.16.2
 -- 5044:5044
+
