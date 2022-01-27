@@ -14,6 +14,7 @@
 * [ Redis]( Redis)
 * [ Ipython]( Ipython)
 * [ ELK]( ELK)
+* [ Prometheus]( Prometheus)
 
 
 **LINUX**
