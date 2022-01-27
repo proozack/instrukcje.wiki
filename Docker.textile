@@ -95,3 +95,9 @@ docker run -d --name apache-php -p 80:80 -v apache-data:/var/www/html  php:7.4-a
 </pre>
 
 docker update --restart unless-stopped $(docker ps -q)
+
+
+/etc/docker/daemon.json
+<pre>
+{"log-driver": "json-file","log-opts": {"max-size": "10m","max-file": "3"}}
+</pre>
