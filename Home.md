@@ -5,6 +5,7 @@
 * [ Python]( Python)
 * [ Flask-Migrate]( FLASK-Migrate)
 * [ Celery]( Celery)
+* [ PDB]( PDB)
 
 **INNE**
 * [ GIT]( GIT)
