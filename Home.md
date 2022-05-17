@@ -25,3 +25,4 @@
 * [Ports](ports)
 * [Grep](grep)
 * [tcpdump](tcpdump)
+* [systemctl](systemctl)
