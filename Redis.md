@@ -1,14 +1,30 @@
-instalacja redisa
-sudo apt-get install redis-server
+### Instaling REDIS
 
-<pre>
+
+**On Linux**
+```
+sudo apt-get install redis-server
+```
+
+**On docker**
+```
 docker run -v /resources/redis:/usr/local/etc/redis \
 --name myredis redis redis-server /usr/local/etc/redis/redis.conf \
 -p "6379:6379" \
 -d redis:latest
+```
 
+
+### Run redis:
+
+
+```
 docker run --name redis -p 6379:6379 -d redis
-</pre>
+```
+
+### Run Redis client:
 
 
-redis-cli -h 127.0.0.1 -p 11002 -n 0 -a hasło
+```
+redis-cli -h 127.0.0.1 -p 11002 -n 0 -a password
+```
