@@ -11,6 +11,7 @@
 * [ GIT]( GIT)
 * [ VIM]( VIM)
 * [ Docker]( Docker)
+* [ Docker Compose](docker_compose)
 * [ Postgres]( Postgres)
 * [ Redis]( Redis)
 * [ Ipython]( Ipython)
