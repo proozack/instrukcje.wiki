@@ -37,3 +37,14 @@ sofia_contact */1000
 ```
 
 
+## Ports
+```
+3478 - STUN Discovery (UDP)
+3479 - STUN Discovery (UDP)
+5060 - Sofia Internal Profile (TCP & UDP)
+5080 - Sofia External Profile (TCP & UDP)
+8021 - Event Socket (TCP)
+16384-32768 - RTP Ports (UDP)
+```
+
+
