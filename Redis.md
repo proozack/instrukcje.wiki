@@ -28,3 +28,9 @@ docker run --name redis -p 6379:6379 -d redis
 ```
 redis-cli -h 127.0.0.1 -p 11002 -n 0 -a password
 ```
+
+
+### Take the number of tasks waiting in the celery queue
+```
+LLEN "celery"
+```
